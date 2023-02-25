@@ -1,3 +1,33 @@
+## 2023-02-25
+
+### Done
+
+* Wrote a short story and made two banners for it
+* Posted all of those
+* Started project calendars and bought supplies for using them
+
+### To Do
+
+* Work Monday & Tuesday, say farewell to co-workers and stuff
+* Wednesday is a day off, REST
+* Organize physical workplaces for next week
+* Organize development workspace
+  - remove old development installations
+
+  - install Visual Studio Code
+    - install WSL2 plugin
+    - install Robot Framework plugin
+   
+  - remove and re-install WSL2
+    - install Python with venv and poetry
+    - install Node with Node Version Manager (nvm)
+  
+  - clone git project to WSL2
+  - use venv to install Python, use nvm to install Node
+  - install Robot Framework, modules etc. in project
+    (~/git/project-giskard)
+
+  - document everything to this wiki
 
 ## 2023-02-18
 

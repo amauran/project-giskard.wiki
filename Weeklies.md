@@ -29,6 +29,15 @@
 
   - document everything to this wiki
 
+
+### Decisions
+
+* Weekly routine:
+  - Monday - Thursday: 3 days for writing, 1 day for Robot Framework
+  - Friday: day off
+  - Saturday - Sunday: Robot Framework
+  - Weekly meeting on Saturday
+
 ## 2023-02-18
 
 ### Done

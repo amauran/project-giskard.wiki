@@ -32,7 +32,7 @@
 * Updated Windows -_-
 
 * Re-installed WSL
-  - open Terminal, open a Powershell window
+  - open Terminal, open a Powershell window as admin
   - enter command `wsl --install` (only works if WSL is not installed at all)
     - this will install WSL, which will then by default install Ubuntu
     - To change the distribution installed use command `wsl --install -d <Distribution Name>`
@@ -41,7 +41,7 @@
   - open Terminal, open Ubuntu window
   - enter command `sudo apt update` (this will find info on available updates)
   - enter command `sudo apt upgrade` (this will actually install the updates)
-  - this can also be done with `sudo apt update && sudo apt upgrade -y`(performs both, but only performs upgrade if update succeeds)
+  - this can also be done with `sudo apt update && sudo apt upgrade -y` (performs both, but only performs upgrade if update succeeds)
 
 ## Checks
   - Installed and ran 'xeyes' for Ubuntu to check that graphics really work with WSL on this setup

@@ -7,9 +7,9 @@
 * Windows Terminal already installed (Powershell, Ubuntu)
 
 ## Clean up
-* Uninstalled Python from the Windows side
+* Uninstalled Ubuntu from Windows before removing WSL
   - go to Start Menu, Settings, Apps & Features
-  - click on app (in this case Ubuntu)
+  - click on app
   - choose uninstall
 
 * Removed WSL feature (for cleaner setup and to learn how to install it later)

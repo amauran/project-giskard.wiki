@@ -1,4 +1,4 @@
-# 4.3.2023
+# 2023-03-04
 
 ## Starting status
 * an older MSi laptop with Windows 10, with both NVIDIA and Intel graphics cards

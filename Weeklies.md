@@ -1,3 +1,50 @@
+## 2023-03-05
+
+## Done
+* Finished work things and said farewell to co-workers -_-
+* Organized part of the physical workspace
+* Organized part of the development workspace
+  - uninstalled Ubuntu from Windows
+  - removed old WSL feature
+  - updated BIOS, firmware, graphic drivers, Windows, etc.\
+    <https://github.com/amauran/project-giskard/wiki/Setting-up-the-work-environment>
+  
+* PoC Happy-Robot
+  - Proof of Concept: testing some concept to see if it's viable
+  - tested setting up a server (Linux)
+  - tested installing nginx on the server
+  - tested editing the index page
+  - planned to use a similar setup, because we need a server to set up a test environment in
+   <https://happy-robot.nimbus.fi/>
+
+* Documented things
+
+
+## To Do
+* Check if Python is still installed on the Windows side
+  - remove if it is
+
+* Install into WSL
+  - poetry (and venv if needed)
+  - Node with Node Version Manager (nvm)
+  - Robot Framework plugin (if not there already)
+  - any other modules needed
+    - Browser library for Robot Framework (replaces Selenium)
+    <https://robotframework-browser.org/>
+
+* Clone git project (project-giskard) to WSL
+
+* After development workspace is ready, test it
+  - find some simple Robot Framework code online, copy/modify it and make a test run
+
+* Start a new wiki page (glossary/dictionary)
+
+* Document everything
+
+
+
+
+
 ## 2023-02-25
 
 ### Done

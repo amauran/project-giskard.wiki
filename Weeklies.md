@@ -36,6 +36,7 @@
 
 * After development workspace is ready, test it
   - find some simple Robot Framework code online, copy/modify it and make a test run
+  - preferably code that uses Browser library instead of Selenium (because Selenium is getting old)
 
 * Start a new wiki page (glossary/dictionary)
 

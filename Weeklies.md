@@ -41,6 +41,12 @@
 
 * Document everything
 
+* Things to read/learn if time:
+  - understanding Linux root folders
+  <https://averagelinuxuser.com/linux-root-folders-explained/> or similar reading
+  - types of software testing
+  - agile manifesto <https://agilemanifesto.org/> + one critique against it
+  - learn them in a way that you could explain them to a newbie
 
 
 

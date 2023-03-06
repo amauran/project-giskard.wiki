@@ -50,6 +50,9 @@
   - learn them in a way that you could explain them to a newbie
 
 
+* Add Hetzner Firewall to the Happy Robot server.
+  - Configure firewall so that the server can only accessed from the home network IP address
+
 
 
 ## 2023-02-25

@@ -51,7 +51,7 @@
 
 
 * Add Hetzner Firewall to the Happy Robot server.
-  - Configure firewall so that the server can only accessed from the home network IP address
+  - Configure firewall so that the server can only be accessed from the home network IP address
 
 
 

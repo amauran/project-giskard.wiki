@@ -77,7 +77,7 @@
 * Installed Node Version Manager in the user home directory
   - there are commands for getting and running the installer, but I think we took the command out of that and just ran it in a bash window \
    (clearly this was not properly documented at the time ;D)
-  - also installed Node Package Manager `sudo apt install npm`
+  - npm gets installed along with Node
 
 * Installed a Long-Term Support version of Node with nvm
   - `nvm install --lts`

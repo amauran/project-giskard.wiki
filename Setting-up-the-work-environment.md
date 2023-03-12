@@ -23,7 +23,7 @@
   - brought in old projects first, just unzipped into 'Git'
 
 * created a .ssh folder in the user home directory for ssh keys
-  - created ssh keys to use with project \ 
+  - created ssh keys to use with project \
     (for cloning the project and getting access to the project server)
   - removed some usage permissions from the private key with\
     `chmod og-r <filename>` (remove the read permission for all users except the file’s owner)\

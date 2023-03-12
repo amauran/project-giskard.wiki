@@ -1,3 +1,60 @@
+## 2023-03-12
+
+## Done
+* Finished development workspace setup
+  - [detailed documentation here](https://github.com/amauran/project-giskard/wiki/Setting-up-the-work-environment)
+
+* Installed into WSL
+  - poetry, Node
+
+* Cloned git project (project-giskard) to WSL
+  - created virtual environment into project folder
+  - installed Robot Framework into venv
+  - [after some thought](https://github.com/amauran/project-giskard/wiki/Selenium-vs.-Playwright:-just-a-few-thoughts-regarding-this-project) installed Selenium and SeleniumLibrary into venv
+  - installed chromedriver into venv
+
+* Installed Chrome into Ubuntu for all users
+  - fixed apt-key issue with Google repository
+  - installed Chrome
+
+
+* tested development environment with a few easy demo robots - great success :D 
+
+* created firewall for test server
+ - made inbound rule to accept only specific IP
+
+* Started a new wiki page (glossary/dictionary)
+
+* Documented everything (as well as I remembered)
+
+* Learned about Linux root directories
+
+
+## TO DO
+
+* Start doing tests
+  - simple tests on different sites or do other random test :D 
+    - like the image search/save from instagram or similar site
+    - test posting without publishing on DW?
+    - autologin somewhere
+    - find simple demo samples and try to figure out how they work
+
+> **GOAL FOR TESTS**
+> * to learn how to write a simple test that is able to fill a form (such as login, etc.) and check the result
+>   - like change a part of text and then search for it like in the Playwright example
+
+## Secondary to do
+
+* Things to read/learn if time:
+  - types of software testing
+  - agile manifesto <https://agilemanifesto.org/> + one critique against it
+  - learn them in a way that you could explain them to a newbie
+
+
+
+
+
+
 ## 2023-03-05
 
 ## Done

@@ -118,4 +118,4 @@ server {
 
 ## 5. Install Wordpress
 
-following the instructions on the side of the package.
+Follow the instructions on the side of the package.

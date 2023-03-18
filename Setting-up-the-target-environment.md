@@ -53,16 +53,17 @@ flush privileges;
 ## 3. Install PHP
 
 ```bash
-sudo apt install php8.1-fpm php-mysql php-curl php-gd php-intl php-mbstring php-soap php-xml php-xmlrpc php-zip
+sudo apt install php8.1-fpm php-mysql php-curl php-gd php-intl php-mbstring php-soap php-xml php-xmlrpc php-zip php-imagick
 ```
 
 Follow these instructions to make *nginx* to execute PHP code:\
 <https://www.digitalocean.com/community/tutorials/php-fpm-nginx>
 
-Edit `/etc/php/8.1/fpm/php.ini` and uncomment the line:
+Edit `/etc/php/8.1/fpm/php.ini` and make sure the following lines exists:
 
 ```ini
 extension=mysqli
+extension=php_imagemagick
 ```
 
 ## 4. Add `nginx` configuration

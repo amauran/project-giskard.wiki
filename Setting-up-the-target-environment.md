@@ -116,6 +116,6 @@ server {
 }
 ```
 
-### 5. Install Wordpress
+## 5. Install Wordpress
 
 following the instructions on the side of the package.

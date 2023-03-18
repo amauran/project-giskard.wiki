@@ -18,3 +18,11 @@
 [YAML syntax docs](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
 
 [yaml.org](https://yaml.org/)
+
+
+## Selenium / SeleniumLibrary
+
+[SeleniumLibrary keywords](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html)
+
+[Locating elements](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Locating%20elements)
+

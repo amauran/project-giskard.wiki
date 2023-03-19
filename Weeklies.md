@@ -63,7 +63,7 @@
 * Learned about Linux root directories
 
 
-##E TO DO
+### TO DO
 
 * Start doing tests
   - simple tests on different sites or do other random test :D 

@@ -1,6 +1,7 @@
 ## 2023-03-19
 
 ### Done
+
 * Wrote and ran first robot tests
   - using Chrome and SeleniumLibrary's built in keywords
   - opening browser, going to a specific url
@@ -15,11 +16,11 @@
   - installed pyYaml to venv with poetry
   - added yaml syntax highlighting to VSCode
 
-
 * Set up a testing environment (webshop done by Tero)
   - [documentation here](https://github.com/amauran/project-giskard/wiki/Setting-up-the-target-environment)
 
-### TODO
+### To Do
+
 * check out [Robocorp beginner course](https://robocorp.com/docs/courses/beginners-course)
 * write a test case that signs a user into the Happy Robot shop (the test environment)
   - create a user beforehand
@@ -30,10 +31,12 @@
 > get more used to writing test cases (the basic structure, jargon, etc.)
 > aiming to be able to talk about creating custom keywords next time
 
+---
 
 ## 2023-03-12
 
 ### Done
+
 * Finished development workspace setup
   - [detailed documentation here](https://github.com/amauran/project-giskard/wiki/Setting-up-the-work-environment)
 
@@ -50,7 +53,6 @@
   - fixed apt-key issue with Google repository
   - installed Chrome
 
-
 * tested development environment with a few easy demo robots - great success :D 
 
 * created firewall for test server
@@ -62,8 +64,7 @@
 
 * Learned about Linux root directories
 
-
-### TO DO
+### To Do
 
 * Start doing tests
   - simple tests on different sites or do other random test :D 
@@ -83,14 +84,12 @@
   - agile manifesto <https://agilemanifesto.org/> + one critique against it
   - learn them in a way that you could explain them to a newbie
 
-
-
-
-
+---
 
 ## 2023-03-05
 
 ### Done
+
 * Finished work things and said farewell to co-workers -_-
 * Organized part of the physical workspace
 * Organized part of the development workspace
@@ -109,8 +108,8 @@
 
 * Documented things
 
-
 ### To Do
+
 * Check if Python is still installed on the Windows side
   - remove if it is
 
@@ -139,11 +138,10 @@
   - agile manifesto <https://agilemanifesto.org/> + one critique against it
   - learn them in a way that you could explain them to a newbie
 
-
 * Add Hetzner Firewall to the Happy Robot server.
   - Configure firewall so that the server can only be accessed from the home network IP address
 
-
+---
 
 ## 2023-02-25
 
@@ -176,7 +174,6 @@
 
   - document everything to this wiki
 
-
 ### Decisions
 
 * Weekly routine:
@@ -184,6 +181,8 @@
   - Friday: day off
   - Saturday - Sunday: Robot Framework
   - Weekly meeting on Saturday
+
+---
 
 ## 2023-02-18
 

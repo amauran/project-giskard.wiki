@@ -28,8 +28,8 @@
   - after signing new user in, put something in the shopping cart
 
 > **GOAL FOR TESTS**
-> get more used to writing test cases (the basic structure, jargon, etc.)
-> aiming to be able to talk about creating custom keywords next time
+> * get more used to writing test cases (the basic structure, jargon, etc.)
+>   - aiming to be able to talk about creating custom keywords next time
 
 ---
 

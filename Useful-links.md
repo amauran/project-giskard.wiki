@@ -26,3 +26,9 @@
 
 [Locating elements](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Locating%20elements)
 
+
+## Other stuff
+
+[Markdown syntax](https://www.markdownguide.org/basic-syntax/)
+
+

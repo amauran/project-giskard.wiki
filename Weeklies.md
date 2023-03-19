@@ -1,6 +1,39 @@
+## 2023-03-19
+
+### Done
+* Wrote and ran first robot tests
+  - using Chrome and SeleniumLibrary's built in keywords
+  - opening browser, going to a specific url
+  - finding elements on page and interacting with them
+    - button
+    - text box
+  - used simple yaml files as variable files
+    - element paths
+    - login information
+
+* To be able to use yaml files
+  - installed pyYaml to venv with poetry
+  - added yaml syntax highlighting to VSCode
+
+
+* Set up a testing environment (webshop done by Tero)
+  - [documentation here](https://github.com/amauran/project-giskard/wiki/Setting-up-the-target-environment)
+
+### TODO
+* check out [Robocorp beginner course](https://robocorp.com/docs/courses/beginners-course)
+* write a test case that signs a user into the Happy Robot shop (the test environment)
+  - create a user beforehand
+  - can also try creating a new user through the shop
+  - after signing new user in, put something in the shopping cart
+
+> **GOAL FOR TESTS**
+> get more used to writing test cases (the basic structure, jargon, etc.)
+> aiming to be able to talk about creating custom keywords next time
+
+
 ## 2023-03-12
 
-## Done
+### Done
 * Finished development workspace setup
   - [detailed documentation here](https://github.com/amauran/project-giskard/wiki/Setting-up-the-work-environment)
 
@@ -30,7 +63,7 @@
 * Learned about Linux root directories
 
 
-## TO DO
+##E TO DO
 
 * Start doing tests
   - simple tests on different sites or do other random test :D 
@@ -43,7 +76,7 @@
 > * to learn how to write a simple test that is able to fill a form (such as login, etc.) and check the result
 >   - like change a part of text and then search for it like in the Playwright example
 
-## Secondary to do
+#### Secondary to do
 
 * Things to read/learn if time:
   - types of software testing
@@ -57,7 +90,7 @@
 
 ## 2023-03-05
 
-## Done
+### Done
 * Finished work things and said farewell to co-workers -_-
 * Organized part of the physical workspace
 * Organized part of the development workspace
@@ -77,7 +110,7 @@
 * Documented things
 
 
-## To Do
+### To Do
 * Check if Python is still installed on the Windows side
   - remove if it is
 

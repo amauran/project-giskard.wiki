@@ -25,7 +25,7 @@
   - used keyword `Page Should Contain Element` + path to element
 * close browser
 
-### 4. Open / Attempt login (filled) / Clos********e
+### 4. Open / Attempt login (filled) / Close
 
 **Note:**
 

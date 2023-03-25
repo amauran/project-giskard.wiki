@@ -2,6 +2,8 @@
 
 [https://robotframework.org/](https://robotframework.org/)
 
+[Robot Framework Built-in library keywords](https://robotframework.org/robotframework/latest/libraries/BuiltIn.html#library-documentation-top)
+
 [Robot Framework user guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 
 [Various Robot Framework docs and guides](https://docs.robotframework.org/)

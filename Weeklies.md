@@ -1,3 +1,40 @@
+## 2023-03-26
+
+### Done
+
+* wrote a test case that signs a user into the Happy Robot shop (the test environment)
+  - created a test user (customer) beforehand
+    - created a new email address in the nimbus.fi domain for the test user
+    - created a new user in the shop with the test email
+  - after signing the new user in, put something in the shopping cart
+    - created two products in the Happy Robot shop to use for the test
+    - logged the user in, added products in the cart, and checked they really were in the cart
+    - tests are better documented in the robot files
+  - tests succeeded, eventually :)
+
+* check out [Robocorp beginner course](https://robocorp.com/docs/courses/beginners-course)
+  - partially checked
+
+### To Do
+
+* Learn more about selectors (start with CSS)
+  - Links:
+    - [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
+    - [xpath selectors](https://developer.mozilla.org/en-US/docs/Web/XPath) (secondary)
+    - [additional reading about CSS selectors](https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
+
+  - Test different CSS selectors:
+    - all different selector types mentioned in [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
+    - document tests with examples (use Happy Robot main page for these)
+
+  Note: learning CSS first because it is better to understand that before xpath, and using CSS is preferable in most cases.
+
+* Plan different selection/selector strategies and think about when it's best to use which (using the Happy Robot shop)
+  - go to a specific page in shop
+  - select a specific product in shop (go to product page, find it by searching by name, etc.)
+  - handling the shopping cart features (add/remove/item count/etc.)
+
+
 ## 2023-03-19
 
 ### Done

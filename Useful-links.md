@@ -26,6 +26,10 @@
 
 ## CSS, XPath (selectors, combinators, etc.)
 
+[CSS selector cheat sheet](https://devhints.io/css)
+
+[XPath selector cheat sheet](https://devhints.io/xpath)
+
 [W3C Editor's draft (selectors)](https://w3c.github.io/csswg-drafts/selectors/)
 
 [developer.mozilla.org CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)

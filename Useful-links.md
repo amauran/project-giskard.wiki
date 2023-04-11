@@ -6,11 +6,29 @@
 
 [Robot Framework user guide](https://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html)
 
+[Robot Framework standard libraries (like String, BuiltIn)](https://robotframework.org/robotframework/#standard-libraries)
+
 [Various Robot Framework docs and guides](https://docs.robotframework.org/)
 
 [Examples of using variables in Robot Frameworks (including .yaml files)](https://docs.robotframework.org/docs/variables)
 
 [Robocorp - Robot Framework cheat sheets](https://robocorp.com/docs/languages-and-frameworks/robot-framework/cheat-sheet)
+
+
+## Selenium / SeleniumLibrary
+
+[SeleniumLibrary keywords](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html)
+
+[Locating elements](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Locating%20elements)
+
+[Selenium Webdriver common keys usable in code (like ENTER, SPACE,)](https://www.selenium.dev/selenium/docs/api/py/webdriver/selenium.webdriver.common.keys.html)
+
+
+## CSS, XPath (selectors, combinators, etc.)
+
+[W3C Editor's draft (selectors)](https://w3c.github.io/csswg-drafts/selectors/)
+
+[developer.mozilla.org CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
 
 
 ## YAML
@@ -20,13 +38,6 @@
 [YAML syntax docs](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)
 
 [yaml.org](https://yaml.org/)
-
-
-## Selenium / SeleniumLibrary
-
-[SeleniumLibrary keywords](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html)
-
-[Locating elements](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html#Locating%20elements)
 
 
 ## Other stuff

@@ -1,3 +1,28 @@
+## 2023-04-18
+
+### Done
+
+* Learned more about selectors (starting with CSS)
+  - Tested different CSS selectors:
+    - all different selector types mentioned in [CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
+    - documented tests with examples (Selector tests code)
+
+* Did different robot tests (login and shopping cart functions)
+  - go to a specific page in shop
+  - select a specific product in shop (go to product page, find it by searching by name, etc.)
+  - handling the shopping cart features (add/remove/item count/etc.)
+  - pushed example codes into Github, documentation of what was done is in the code
+
+### To Do
+
+* repeat previous tests but now using custom keywords
+  - learn how to create keywords in Robot Framework
+  - clear, single purpose keywords that are reusable in other test suites as well (log in, add item to cart, etc.)
+  - reusable both on user side as well as admin side (making and order, checking the order as admin)
+
+
+## Easter holidays and other stuff
+
 ## 2023-03-26
 
 ### Done

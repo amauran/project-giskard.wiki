@@ -13,6 +13,7 @@
   - Create thin wrappers that allow selecting between Selenium and Browser libraries
   - See: <https://github.com/amauran/project-giskard/wiki/A-Draft-for-the-Portfolio>
 * If Anne feels like writing, the creative writing is a top priority
+* Think about naming conventions and where different types of information needs to be located
 * If there is extra time, study about the theory of testing
   - Links can be found in previous weeklies
 

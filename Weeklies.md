@@ -1,3 +1,21 @@
+## 2023-05-03
+
+### Done
+
+* started creating user keywords using SeleniumLibrary keywords
+* started reorganizing test folders (Resources)
+* created a test using user keywords
+  - login into Happy Robot shop as an existing user
+
+### To Do
+
+* Make a prototype of the Portfolio project
+  - Create thin wrappers that allow selecting between Selenium and Browser libraries
+  - See: <https://github.com/amauran/project-giskard/wiki/A-Draft-for-the-Portfolio>
+* If Anne feels like writing, the creative writing is a top priority
+* If there is extra time, study about the theory of testing
+  - Links can be found in previous weeklies
+
 ## 2023-04-18
 
 ### Done

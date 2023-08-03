@@ -34,6 +34,14 @@
 
 [developer.mozilla.org CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
 
+Pro tip for testing selectors with Inspect element ;D :
+- Instead of `document.querySelector` you can use `$` and instead of `document.querySelectorAll` you can use `$$`
+- $$() { [native code] }
+
+(This example tested in our test shop page)
+- `$$('a[data-product_id="36"]')`
+found --> [a.button.product_type_simple.add_to_cart_button.ajax_add_to_cart]
+
 
 ## YAML
 

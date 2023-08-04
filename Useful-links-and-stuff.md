@@ -36,7 +36,7 @@
 
 Pro tip for testing selectors with Inspect element ;D :
 - Instead of `document.querySelector` you can use `$` and instead of `document.querySelectorAll` you can use `$$`
-- $$() { [native code] }
+- `$$('.menu-item')` -> all with class 'menu-item'
 
 (This example tested in our test shop page)
 - `$$('a[data-product_id="36"]')`

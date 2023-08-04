@@ -1,3 +1,27 @@
+## 2023-08-04
+
+### Done
+
+* created user keyword wrappers for Selenium and Browser
+* created tests using user keywords and wrappers
+  - login into Happy Robot shop as an existing user
+  - add items into shopping cart, then empty shopping cart
+
+### To Do
+
+* make a cleaner and better organized version of previous test folder
+* make a plan for a portfolio test suite
+  - making an order, checking it on the admin side
+* re-install Browser library and test its wrapper also works
+* learn more about testing theories
+  - [Four levels of software testing](https://www.seguetech.com/the-four-levels-of-software-testing/)
+
+* refresh what you learned of selectors
+
+
+## Break for summer
+
+
 ## 2023-05-03
 
 ### Done

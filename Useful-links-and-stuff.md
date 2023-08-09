@@ -24,6 +24,10 @@
 [Selenium Webdriver common keys usable in code (like ENTER, SPACE,)](https://www.selenium.dev/selenium/docs/api/py/webdriver/selenium.webdriver.common.keys.html)
 
 
+## Browser library
+
+[Browser library keywords](https://marketsquare.github.io/robotframework-browser/Browser.html)
+
 ## CSS, XPath (selectors, combinators, etc.)
 
 [CSS selector cheat sheet](https://devhints.io/css)

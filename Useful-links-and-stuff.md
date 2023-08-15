@@ -30,6 +30,8 @@
 
 ## CSS, XPath (selectors, combinators, etc.)
 
+[CSS selectors visual guide & reference](https://fffuel.co/css-selectors/)
+
 [CSS selector cheat sheet](https://devhints.io/css)
 
 [XPath selector cheat sheet](https://devhints.io/xpath)

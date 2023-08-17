@@ -13,4 +13,5 @@
      - selectors are the bits that make up the locator
      --> like id selectors, class selectors, attribute selectors, etc.
      - locator is the full path to the element or elements --> for example `//tbody/tr/td[@class="product-name"]` (XPath)
+  - this just works better for my mind, so I don't get confused all the time :)
 

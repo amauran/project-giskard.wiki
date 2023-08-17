@@ -7,3 +7,10 @@
   - a way of working
   <https://agilemanifesto.org/>
  
+* locator vs. selector
+  - both of these seem to be used when talking about how to point to a web element (with paths made with CSS or XPath)
+  - personally I've come to think of it like this
+     - selectors are the bits that make up the locator
+     --> like id selectors, class selectors, attribute selectors, etc.
+     - locator is the full path to the element or elements --> for example `//tbody/tr/td[@class="product-name"]` (XPath)
+

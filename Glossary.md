@@ -7,7 +7,7 @@
   - a way of working 
   [https://agilemanifesto.org/](https://agilemanifesto.org/)
  
-* locator vs. selector
+* locator vs. selector in Robot Framework manuals and stuff
   - both of these seem to be used when talking about how to point to a web element (with paths made with CSS or XPath)
   - personally I've come to think of it like this
      - selectors are the bits that make up the locator

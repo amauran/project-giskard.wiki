@@ -4,7 +4,7 @@
    <https://en.wikipedia.org/wiki/Proof_of_concept>
 
 * Agile
-  - a way of working
+  - a way of working 
   [https://agilemanifesto.org/](https://agilemanifesto.org/)
  
 * locator vs. selector

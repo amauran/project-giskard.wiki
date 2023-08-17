@@ -5,7 +5,7 @@
 
 * Agile
   - a way of working
-  <https://agilemanifesto.org/>
+  [https://agilemanifesto.org/](https://agilemanifesto.org/)
  
 * locator vs. selector
   - both of these seem to be used when talking about how to point to a web element (with paths made with CSS or XPath)

@@ -1,3 +1,28 @@
+## 2023-08-18
+
+### Done
+
+* made a cleaner and better organized version of previous test folder
+* made a plan for a portfolio test suite
+* started building order handling test
+  - created a manager level user for Happy Robot shop (not fully admin, but with enough rights to handle shop)
+  - customer login already existed, built manager login for WordPress/WooCommerce side of things
+  - customer putting things in shopping cart done earlier, now added things needed to finalize order
+  - note: had to set shop payment method to 'cash on delivery' to avoid adding actual payment methods to shop
+  - added segment to check shopping cart contents on customer side
+  - started building segment for manager to check orders
+  
+### To Do
+
+* finish order handling test
+  - manager checks order and adds discount coupon, and processes order
+  - customer checks order to see coupon is added and order is processed
+  - manager logs in and deletes order
+* re-install Browser library and test its wrapper also works
+* learn more about testing theories
+  - [Four levels of software testing](https://www.seguetech.com/the-four-levels-of-software-testing/)
+
+
 ## 2023-08-04
 
 ### Done

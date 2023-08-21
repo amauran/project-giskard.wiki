@@ -14,6 +14,8 @@
 
 [Robocorp - Robot Framework cheat sheets](https://robocorp.com/docs/languages-and-frameworks/robot-framework/cheat-sheet)
 
+[Robocorp - Robot Framework built in variables](https://robocorp.com/docs/languages-and-frameworks/robot-framework/variables#built-in-variables)
+  - such as boolean true and false: `${True}` `${False}`
 
 ## Selenium / SeleniumLibrary
 

@@ -40,7 +40,6 @@
 * re-install Browser library and test its wrapper also works
 * learn more about testing theories
   - [Four levels of software testing](https://www.seguetech.com/the-four-levels-of-software-testing/)
-
 * refresh what you learned about selectors
 
 

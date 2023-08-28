@@ -15,3 +15,8 @@
      - locator is the full path to the element or elements --> for example `//tbody/tr/td[@class="product-name"]` (XPath)
   - this just works better for my mind, so I don't get confused all the time :)
 
+* headless testing
+  - test is run without a GUI
+
+
+

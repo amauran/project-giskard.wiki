@@ -1,3 +1,25 @@
+## 2023-08-29
+
+### Done
+
+* finished writing the test
+* installed Browser library and Playwright
+* ran successful tests both on Selenium and Browser libraries
+* created a Portfolio folder and copied things there for final cleanup and documentation
+* finished cleaning up code
+* created pushable log folders
+* merged feature to main branch
+* created a branch for documentation
+
+### To Do
+
+* documentation
+  - README.md files on all necessary pages (= inside the folders they need to be in)
+  - GitHub page documentation and organization
+    - what you want to be seen on the front pages of the project and wiki
+* theory of testing (still need to read up on that :D)
+
+
 ## 2023-08-18
 
 ### Done

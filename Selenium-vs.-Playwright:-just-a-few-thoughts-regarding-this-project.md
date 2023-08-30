@@ -2,7 +2,7 @@
 
 ## So this is what happened...
 
-This is a project where I am learning to use Robot Framework. I am not a coder, and I (currently!) I have no work experience in the field :) (I am hoping to change that after this project :D) So everything we are doing, with the kind and more experienced help of my 'project leader', is new to me. And sometimes the learning curve seems a bit steep to climb all at once, so it's best to stop and think a bit. 
+This is a project where I am learning to use Robot Framework. I am not a coder, and I (currently!) have no work experience in the field :) (I am hoping to change that after this project :D) So everything we are doing, with the kind and more experienced help of my 'project leader', is new to me. And sometimes the learning curve seems a bit steep to climb all at once, so it's best to stop and think a bit. 
 
 From what little I had previously learned about Robot Framework, I knew that it required an additional library for web access, and that it was [SeleniumLibrary](https://robotframework.org/SeleniumLibrary/SeleniumLibrary.html), and it uses [Selenium](https://www.selenium.dev/) to work. But there is also another option called [BrowserLibrary](https://robotframework-browser.org/) (a name that doesn't stick to mind as well as Selenium, so I was baffled for a while as to what it was called) that uses [Playwright](https://playwright.dev/).
 

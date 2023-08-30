@@ -49,7 +49,7 @@
 
 ### Done
 
-* created user keyword wrappers for Selenium and Browser
+* created user keyword wrappers for Selenium and Browser (updated as needed with new keywords)
 * created tests using user keywords and wrappers
   - login into Happy Robot shop as an existing user
   - add items into shopping cart, then empty shopping cart

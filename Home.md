@@ -1,6 +1,6 @@
 Welcome to the wiki page for my project! ^_^
 
-Project Giskard is my entry into the world of Robot Framework, and in this wiki I've tried to document this process the best I can. It contains the details of how the project was set up, how it progressed, as well as some discoveries made along the way :)
+Project Giskard is my entry into the world of Robot Framework, and in this wiki I've tried to document this process the best I can. It contains the details of how the project was set up, how it progressed, as well as some discoveries made along the way :) You can find [the project page here](https://github.com/amauran/project-giskard) and the [project portfolio here](https://github.com/amauran/project-giskard)
 
 The best way to follow what really happened would be to check the [Weeklies](https://github.com/amauran/project-giskard/wiki/Weeklies), and then take a peek at other things if you find them interesting. The [Useful links and stuff](https://github.com/amauran/project-giskard/wiki/Useful-links-and-stuff) section might be good to check out if you're also just starting to learn about Robot Framework. But if any bit of this is of any help to anyone else, then all the better ^_^
 

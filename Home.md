@@ -7,3 +7,6 @@ The best way to follow what really happened would be to check the [Weeklies](htt
 And none of this would have happened without the help and encouragement of my beloved husband, so thank you, my project leader ♥! ^_^
 
 ![Robot 3_resize for github wiki](https://github.com/amauran/project-giskard/assets/112192399/1f781490-5b7b-4453-adc5-1660a961505c)
+
+[Cute robot source](https://www.etsy.com/fi-en/listing/1390370362/cute-robot-clipart-10-high-quality-jpgs)
+

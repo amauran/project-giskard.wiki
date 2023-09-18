@@ -1,3 +1,19 @@
+## 2023-09-18
+
+### Done
+
+* finished current version of Portfolio and started applying for jobs
+
+### To Do
+
+* look into writing a custom RPA library
+    - downloads an image and saves it into a folder
+    - renaming the file also
+* keep applying for jobs
+* read about testing in theory (again :D)
+* read about testing through APIs
+
+
 ## 2023-08-29
 
 ### Done

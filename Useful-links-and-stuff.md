@@ -53,7 +53,7 @@ Pro tip for testing CSS selectors with Inspect element ;D :
 found --> [a.button.product_type_simple.add_to_cart_button.ajax_add_to_cart]
 
 Similar function for xpath selectors is `$x()`
-- `$x('//*[@id="wp-admin-bar-my-account"]/a/span[text()="Robbie"]`
+- `$x('//*[@id="wp-admin-bar-my-account"]/a/span[text()="Robbie"]')`
 
 ## YAML
 
